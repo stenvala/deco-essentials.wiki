@@ -10,4 +10,4 @@ It is suitable for this approach due to the magic methods and weak typing which 
 Also, [Reflection](http://php.net/manual/en/book.reflection.php) enables access to create another layer of generics via annotating code.
 
 See how to
-* [Create by descriptive programming an object that models a row in a database](wiki/Model database row)
+* [Create by descriptive programming an object that models a row in a database](Model database row)
