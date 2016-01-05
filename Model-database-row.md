@@ -19,5 +19,4 @@ Properties are annotated te define their database existence and to define their 
    * @unique: true
    * @notNull: true   
    */
-
 ```
