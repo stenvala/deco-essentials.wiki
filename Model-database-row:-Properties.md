@@ -10,11 +10,13 @@ Order of annotations does not matter.
 
 ```
   /**
+   * @autoIncrement: boolean {false}
    * @default: value {null}
    * @get: boolean {true}
    * @index: boolean {false}
    * @notNull: boolean {false}
    * @onUpdate: value {do nothing}
+   * @primaryKey: boolean {false}
    * @references: dictionary {empty} table: string; column: string; onUpdate: string; onDelete: string;
    * @set: boolean {true}
    * @type: enum (integer,string,timestamp)
@@ -22,6 +24,10 @@ Order of annotations does not matter.
    * @validation: dictionary {empty} minLength: integer; maxLength: integer; deny: php-regex; require: php-regex; email: boolean {false}
    */
 ```
+
+#### `@autoIncrement`
+
+Add AUTO_INCREMENT attribute to property
 
 #### `@default`
 
@@ -45,6 +51,10 @@ Don't allow to be null in database
 #### `@onUpdate`
 
 What to do on updating the given object (any other row)
+
+#### `@primaryKey`
+
+Add PRIMARY KEY attribute to property
 
 #### `@references`
 
