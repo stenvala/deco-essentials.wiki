@@ -14,7 +14,7 @@ Order of annotations does not matter.
 
 ```
   /**
-   * (@default)[Database-object-@default]: value {null}
+   * @default: value {null}
    * @get: boolean {true}
    * @index: boolean {false}
    * @notNull: boolean {false}
@@ -26,4 +26,69 @@ Order of annotations does not matter.
    * @validation: dictionary {empty} minLength: integer; maxLength: integer; deny: php-regex; require: php-regex; email: boolean {false}
    */
 ```
+
+#### `@default`
+
+Default value, if value is not given
+
+#### `@get`
+
+Is automatic getter implemented. This would be called then
+```
+$object->getColumnName();
+```
+
+#### `@index`
+
+Is database index column
+
+#### `@notNull`
+
+Don't allow to be null in database
+
+#### `@onUpdate`
+
+What to do on updating the given object (any other row)
+
+#### `@references`
+
+If column is a foreign key then it is defined with this
+
+#### `@set`
+
+Is automatic setter implemented. This would be called then
+```
+$object->setColumnName($value);
+```
+Validation is performed in setter and exception is thrown if it fails
+
+#### `@type`
+
+Variable type, select from the list of available types
+
+#### `@unique`
+
+Is unique in database in this kind of objects
+
+#### `@validation`
+
+Instructions for performing the validation.
+
+##### `@minLength`
+
+Minimum length for string
+
+##### `@maxLength`
+
+Maximum length for string, if given the string will be in MariaDB varchar of this length, otherwise it will be text
+
+##### `@deny`
+
+If the value as a string matches this regular expression, it is not allowed
+
+##### `@require`
+
+If the value as a string doesn't match this regular expression, it is not allowed
+
+
 
