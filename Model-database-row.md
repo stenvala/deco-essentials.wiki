@@ -9,23 +9,21 @@ Properties modelling a column
 
 ### Annotation
 
-Properties are annotated te define their database existence and validation.
+Properties are annotated to define their database existence and validation.
+Order of annotations does not matter.
 
 ```
   /**
-   * @type: enum (integer,string,timestamp)
-   * @validation: dictionary {empty} minLength: integer; maxLength: integer; deny: php-regex; require: php-regex; email: boolean {false}
+   * (@default)[Database-object-@default]: value {null}
+   * @get: boolean {true}
    * @index: boolean {false}
-   * @unique: boolean {false}
    * @notNull: boolean {false}
+   * @onUpdate: value {do nothing}
    * @references: dictionary {empty} table: string; column: string; onUpdate: string; onDelete: string;
    * @set: boolean {true}
-   * @get: boolean {true}
-   * @default: value {null}
-   * @onUpdate: value {do nothing}
+   * @type: enum (integer,string,timestamp)
+   * @unique: boolean {false}
+   * @validation: dictionary {empty} minLength: integer; maxLength: integer; deny: php-regex; require: php-regex; email: boolean {false}
    */
 ```
 
-#### `@type`
-
-Tells
