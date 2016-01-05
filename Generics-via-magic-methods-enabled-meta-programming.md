@@ -9,3 +9,5 @@ For the programming language I selected php.
 It is suitable for this approach due to the magic methods and weak typing which together enable high level of generics - or meta programming.
 Also, [Reflection](http://php.net/manual/en/book.reflection.php) enables access to create another layer of generics via annotating code.
 
+See how to
+* [Create by descriptive programming an object that models a row in a database]()
