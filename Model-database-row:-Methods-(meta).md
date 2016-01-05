@@ -2,6 +2,7 @@ Via annotation the base class adapts its functionality, and especially its metho
 Here we describe the methods that the base class introduces. 
 When method name is created based on property name (and a prefix), suffix the prefix with UpperCamelCase property name. 
 It is converted to match the lowerCamelCase convention.
+Also, do not write the trailing underscore.
 
 ### Instance methods
 
