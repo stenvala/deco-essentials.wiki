@@ -7,7 +7,7 @@ Here we describe the methods that the base class introduces.
 
 ### Class methods
 
-#### `$obj->create($dictionary);`
+#### `$obj::create($dictionary);`
 
 This method allows to create new instance to the database.
 Validation is performed for the data that `@dictionary` contains and new instance is returned on success.
