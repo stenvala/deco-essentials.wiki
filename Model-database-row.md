@@ -5,4 +5,4 @@ To create descriptively a database object, one defines the object properties and
 Properties modelling a column 
 * are protected 
 * use the same name as database column
-* ends with underscore e.g. `$userName_`
+* ends with underscore e.g. `$givenName_`
