@@ -2,7 +2,7 @@ Each class defines single database object and is inherited from a meta-programme
 
 MariaDB based objects are inherited from `\mcc\essentials\abstracts\database\TableRowInMariaDB`.
 
-#### Annotating classes
+### Annotating classes
 
 If a class does not represent a database object but is an increment to it and has an ancestor that is a database class, one annotates the class with `@noTable: true`. 
 Default value is `false`.
