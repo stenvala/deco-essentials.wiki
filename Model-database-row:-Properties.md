@@ -10,7 +10,6 @@ Order of annotations does not matter.
 
 ```
   /**
-   * @allowNull: false {true}
    * @autoIncrement: boolean {false}
    * @default: value {null}
    * @extends: array of strings or string
@@ -19,7 +18,7 @@ Order of annotations does not matter.
    * @notNull: boolean {false}
    * @onUpdate: value {do nothing}
    * @primaryKey: boolean {false}
-   * @references: dictionary {empty} table: string; column: string; onUpdate: string; onDelete: string;
+   * @references: dictionary {empty} table: string; column: string; onUpdate: string; onDelete: string; allowNull: bool {false}
    * @replaces: array of strings or string
    * @set: boolean {true}
    * @type: enum (enum,integer,string,timestamp)
@@ -28,11 +27,6 @@ Order of annotations does not matter.
    * @values: array of values
    */
 ```
-
-#### `@allowNull`
-
-Allow null value in foreign key.
-
 
 #### `@autoIncrement`
 
