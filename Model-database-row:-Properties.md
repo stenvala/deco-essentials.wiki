@@ -18,7 +18,8 @@ Order of annotations does not matter.
    * @notNull: boolean {false}
    * @onUpdate: value {do nothing}
    * @primaryKey: boolean {false}
-   * @references: dictionary {empty} table: string; column: string; onUpdate: string; onDelete: string; allowNull: bool {false}
+   * @references: dictionary {empty} table: string; 
+   * \\: column: string; onUpdate: string; onDelete: string; allowNull: bool {false}
    * @replaces: array of strings or string
    * @set: boolean {true}
    * @type: enum (enum,integer,string,timestamp)
