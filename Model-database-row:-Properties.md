@@ -10,6 +10,7 @@ Order of annotations does not matter.
 
 ```
   /**
+   * @allowNull: false {true}
    * @autoIncrement: boolean {false}
    * @default: value {null}
    * @extends: array of strings or string
@@ -27,6 +28,11 @@ Order of annotations does not matter.
    * @values: array of values
    */
 ```
+
+#### `@allowNull`
+
+Allow null value in foreign key.
+
 
 #### `@autoIncrement`
 
