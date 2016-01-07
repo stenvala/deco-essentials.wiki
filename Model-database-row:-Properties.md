@@ -12,16 +12,19 @@ Order of annotations does not matter.
   /**
    * @autoIncrement: boolean {false}
    * @default: value {null}
+   * @extends: array of strings or string
    * @get: boolean {true}
    * @index: boolean {false}
    * @notNull: boolean {false}
    * @onUpdate: value {do nothing}
    * @primaryKey: boolean {false}
    * @references: dictionary {empty} table: string; column: string; onUpdate: string; onDelete: string;
+   * @replaces: array of strings or string
    * @set: boolean {true}
-   * @type: enum (integer,string,timestamp)
+   * @type: enum (enum,integer,string,timestamp)
    * @unique: boolean {false}
    * @validation: dictionary {empty} minLength: integer; maxLength: integer; deny: php-regex; require: php-regex; email: boolean {false}
+   * @values: array of values
    */
 ```
 
@@ -32,6 +35,10 @@ Add AUTO_INCREMENT attribute to property
 #### `@default`
 
 Default value, if value is not given
+
+#### `@extends`
+
+Can be used when some property from the parent object is extended, for example if there is a property of type enum, one can define additional allowed values with `@values` in the child class and then tell to extend values by `@extends: values`
 
 #### `@get`
 
