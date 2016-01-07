@@ -19,12 +19,15 @@ Order of annotations does not matter.
    * @onUpdate: value {do nothing}
    * @primaryKey: boolean {false}
    * @references: dictionary {empty} table: string; 
-   * \\: column: string; onUpdate: string; onDelete: string; allowNull: bool {false}
+   * \\: column: string; onUpdate: string; onDelete: string; 
+   * \\: allowNull: bool {false}
    * @replaces: array of strings or string
    * @set: boolean {true}
    * @type: enum (enum,integer,string,timestamp)
    * @unique: boolean {false}
-   * @validation: dictionary {empty} minLength: integer; maxLength: integer; deny: php-regex; require: php-regex; email: boolean {false}
+   * @validation: dictionary {empty} minLength: integer; 
+   * \\: maxLength: integer; deny: php-regex; require: php-regex; 
+   * \\: email: boolean {false}
    * @values: array of values
    */
 ```
