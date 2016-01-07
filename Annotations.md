@@ -10,3 +10,10 @@ Values are type converted in following way:
 * `true` and `false` strings are converted to booleans
 * integers are converted to integers
 * all the others are strings
+
+Annotations can be continued to the next row by starting the row with `\\;`, for example:
+
+```
+   * @values: DELETE, GET, POST
+   * \\: PUT
+```
