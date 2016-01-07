@@ -1,4 +1,4 @@
-Here we define annotations. 
+Here we define conventions about using annotations. 
 They can be of three types
 
 * Single Value 
