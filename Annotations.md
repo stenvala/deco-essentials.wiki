@@ -11,7 +11,7 @@ Values are type converted in following way:
 * integers are converted to integers
 * all the others are strings
 
-Annotations can be continued to the next row by starting the row with `\\;`, for example:
+Annotations can be continued to the next row by starting the row with `\\:`, for example:
 
 ```
    * @values: DELETE, GET, POST
