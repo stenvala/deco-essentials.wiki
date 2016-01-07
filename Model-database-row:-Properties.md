@@ -67,6 +67,11 @@ Add PRIMARY KEY attribute to property
 
 If column is a foreign key then it is defined with this
 
+#### `@replaces`
+
+If annotation replaces by level annotation in class hierarcy. 
+Define which annotations are replaced with a list or a single string.
+
 #### `@set`
 
 Is automatic setter implemented. This would be called then
