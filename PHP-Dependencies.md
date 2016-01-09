@@ -1,0 +1,1 @@
+* [runkit](http://php.net/manual/en/book.runkit.php) (reason: dynamically create class constants) 
