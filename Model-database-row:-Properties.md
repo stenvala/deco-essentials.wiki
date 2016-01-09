@@ -15,13 +15,13 @@ Order of annotations does not matter.
    * @extends: array of strings or string
    * @get: boolean {true}
    * @index: boolean {false}
+   * @inherits: boolean {true}
    * @notNull: boolean {false}
    * @onUpdate: value {do nothing}
    * @primaryKey: boolean {false}
    * @references: dictionary {empty} table: string; 
    * \\: column: string; onUpdate: string; onDelete: string; 
    * \\: allowNull: bool {false}
-   * @replaces: array of strings or string
    * @set: boolean {true}
    * @type: enum (enum,integer,string,timestamp)
    * @unique: boolean {false}
@@ -42,7 +42,7 @@ Default value, if value is not given
 
 #### `@extends`
 
-Can be used when some property from the parent object is extended, for example if there is a property of type enum, one can define additional allowed values with `@values` in the child class and then tell to extend values by `@extends: values`
+Can be used when some property from the parent object is extended and not overridden, for example if there is a property of type enum, one can define additional allowed values with `@values` in the child class and then tell to extend values by `@extends: values`
 
 #### `@get`
 
@@ -54,6 +54,10 @@ $object->getColumnName();
 #### `@index`
 
 Is database index column
+
+#### `@inherits`
+
+If parent class has the same property, are public and protected annotations inherited from parent's property's annotations. Parent class properties are overridden by default unless annotation `@extends` is used.
 
 #### `@notNull`
 
