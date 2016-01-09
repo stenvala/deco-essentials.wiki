@@ -1,1 +1,1 @@
-Welcome to the php-meta wiki!
+Welcome to the deco wiki!
