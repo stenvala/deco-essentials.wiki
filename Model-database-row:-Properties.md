@@ -2,17 +2,17 @@ Properties modelling a column
 * are protected 
 * use the same name as database column
 * ends with underscore e.g. `$givenName_`
+* are declared via annotating the property
 
 ### Annotation
 
-Properties are annotated to define their database existence and validation.
-Order of annotations does not matter.
+Below is the list of all available annotations and below that their descriptions
 
 ```
   /**
    * @autoIncrement: boolean {false}
    * @default: value {null}
-   * @extends: array of strings or string
+   * @extends: array of strings or string to array
    * @get: boolean {true}
    * @index: boolean {false}
    * @inherits: boolean {true}
@@ -42,7 +42,7 @@ Default value, if value is not given
 
 #### `@extends`
 
-Can be used when some property from the parent object is extended and not overridden, for example if there is a property of type enum, one can define additional allowed values with `@values` in the child class and then tell to extend values by `@extends: values`
+Can be used when some property from the parent object is extended and not overridden, for example if there is a property of type enum, one can define additional allowed values with `@values` in the child class and then tell to extend values by `@extends: values`. If `@extends` is given all the other properties are inherited excluding those of `private` properties in parent class.
 
 #### `@get`
 
@@ -57,7 +57,9 @@ Is database index column
 
 #### `@inherits`
 
-If parent class has the same property, are public and protected annotations inherited from parent's property's annotations. Parent class properties are overridden by default unless annotation `@extends` is used.
+If parent class has the same property, public and protected annotations are inherited from parent's property's annotations. 
+Parent class properties are overridden by default unless annotation `@extends` is used. 
+If `@extends` is used, it is not needed to have annotation `@inherits`.
 
 #### `@notNull`
 
