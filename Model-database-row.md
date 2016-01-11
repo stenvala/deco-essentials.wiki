@@ -1,2 +1,2 @@
-* [Class](Model-database-row:-Class)
+* [Class](Model-database-row-Class)
 * [Properties](Model-database-row:-Properties)
