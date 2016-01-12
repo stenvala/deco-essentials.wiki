@@ -1,0 +1,1 @@
+Each class is inherited from a prototype class `\deco\essentials\util\prototypes\rest\SlimClass`
