@@ -8,3 +8,16 @@ Rules
 * Tables are not prefixed (nor suffixed, unless you use suffixes in class names)
 * lowerCamelCase for properties, variables, methods, annotations and script names
 * Write reserved words in database queries with CAPITAL LETTERS
+
+Order of method introduction in classes
+
+* `__construct`
+* public
+* protected
+* private
+* `__call`
+* protected DECO*
+* private DECO*
+* `__callStatic`
+
+N.B. Methods where `__call` and `__callStatic` redirect to are prefixed with DECO
