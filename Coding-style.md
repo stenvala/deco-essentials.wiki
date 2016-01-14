@@ -13,11 +13,16 @@ Order of method introduction in classes
 
 * `__construct`
 * public
+* public static
 * protected
+* protected static
 * private
+* private static
 * `__call`
 * protected DECO*
 * private DECO*
 * `__callStatic`
+* protected DECO*
+* private DECO*
 
 N.B. Methods where `__call` and `__callStatic` redirect to are prefixed with DECO
