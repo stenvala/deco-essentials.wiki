@@ -1,8 +1,7 @@
-Via annotation the base class adapts its functionality, and especially its methods, for the described behaviour.
-Here we describe the methods that the base class under question introduces. 
+Via annotations the base class adapts its functionality, and especially its methods, for the described behaviour.
+Here we describe the methods that the base class has. 
 When method name is created based on property name (and a prefix), suffix the prefix with UpperCamelCase property name. 
 It is converted to match the lowerCamelCase convention.
-Also, do not write the trailing underscore.
 
 ### Instance methods
 
