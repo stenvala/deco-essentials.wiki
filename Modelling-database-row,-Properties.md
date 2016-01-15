@@ -1,8 +1,8 @@
 Properties modelling a column 
 * are protected 
 * use the same name as database column
-* ends with underscore e.g. `$givenName_`
 * are declared via annotating the property
+* are by default all protected properties with annotation `@type`, but not those with annotation `@nodb: true`
 
 ### Annotation
 
