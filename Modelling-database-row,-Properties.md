@@ -26,7 +26,8 @@ Below is the list of all available annotations and below that their descriptions
    * @type: enum (enum,integer,string,timestamp)
    * @unique: boolean {false}
    * @validation: dictionary {empty} minLength: integer; 
-   * \\: maxLength: integer; deny: php-regex; require: php-regex; 
+   * \\: maxLength: integer; minValue: integer; maxValue: integer;
+   * \\: deny: php-regex; require: php-regex; 
    * \\: email: boolean {false}
    * @values: array of values
    */
